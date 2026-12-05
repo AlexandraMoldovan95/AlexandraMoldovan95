@@ -18,7 +18,7 @@ Nine small, real products, each scoped and tested like something a client would 
 - Docker-based local deployment
 - A natural-language query layer with a validated plan before any calculation runs
 
-**Stack across the projects:** JavaScript, TypeScript, Python, Supabase (Postgres + RLS), SQLite, ChromaDB, Docker, Netlify, Val Town.
+**Stack across the projects:** JavaScript, TypeScript, Python, FastAPI, Electron, Supabase (Postgres + RLS), ChromaDB, Upstash Redis, Docker, Netlify, Vercel.
 
 **From the support side:** Jira, ITSM, SLA-bound triage, cross-team escalation, technical documentation.
 
