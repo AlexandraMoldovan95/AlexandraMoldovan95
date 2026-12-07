@@ -4,7 +4,7 @@ Technical support engineer (3 years, HP EMEA L1) transitioning into QA, UI desig
 
 ## What support gave me
 
-Years of root-causing real production issues - reading logs, reproducing edge cases under time pressure, writing reports precise enough for someone else to act on without re-doing the investigation - is most of what QA actually is, just without the title. The shift now is extending that same instinct into the code itself: writing it, testing it, and shipping it, with an AI coding agent as the practical tool for doing that as a career-changer rather than a four-year detour.
+Years of root-causing real production issues - reading logs, reproducing edge cases under time pressure, writing reports precise enough for someone else to act on without re-doing the investigation - is most of what QA actually is, just without the title. The shift now is extending that same instinct into the code itself: writing it, testing it, and shipping it, with an AI coding agent as the practical tool that makes this change possible now.
 
 ## What I've been building
 
@@ -24,7 +24,7 @@ Nine small, real products, each scoped and tested like something a client would 
 
 ## Right now
 
-- Studying for ISTQB Foundation Level, self-directed
+- Studying for ISTQB Foundation Level, self-directed; exam planned for Q1 2027
 - Finishing and polishing the nine portfolio projects
 - Open to roles in QA, UI and product design, AI development, or AI engineering
 
