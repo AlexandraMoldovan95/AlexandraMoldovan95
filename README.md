@@ -25,7 +25,6 @@ Nine small, real products, each scoped and tested like something a client would 
 ## Right now
 
 - Studying for ISTQB Foundation Level, self-directed; exam planned for Q1 2027
-- Finishing and polishing the nine portfolio projects
 - Open to roles in QA, UI and product design, AI development, or AI engineering
 
 Full write-ups and live demos: [alexandra-moldovan.netlify.app](https://alexandra-moldovan.netlify.app/)
