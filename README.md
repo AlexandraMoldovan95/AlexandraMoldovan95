@@ -10,7 +10,7 @@ Years of root-causing real production issues - reading logs, reproducing edge ca
 
 Nine small, real products, each scoped and tested like something a client would actually pay for - not tutorial clones:
 
-- A Windows app published in the Microsoft Store: [Note Organizer](https://apps.microsoft.com/detail/9NBS2548QTXF), free, for Windows 11
+- A notes app published in the [Microsoft Store](https://apps.microsoft.com/detail/9NBS2548QTXF) and on [Google Play](https://play.google.com/store/apps/details?id=ro.noteorganizer.app): [Note Organizer](https://note-organizer-8f7772.netlify.app/), free, for Windows 11 and Android
 - Authentication and row-level security on Postgres (Supabase)
 - A service-worker PWA
 - AI features, both server-side and bring-your-own-key
